@@ -1,0 +1,335 @@
+/* EXTRA EXTRA LARGE DESKTOPS */
+@media (max-width: 1800px) {}
+
+/* EXTRA LARGE DESKTOPS */
+@media (min-width: 1440px) and (max-width: 1799px) {}
+
+/* LARGE DESKTOPS */
+@media (min-width: 1200px) and (max-width: 1439px) {}
+
+/* 2. MINI DESKTOPS & LANDSCAPE TABLETS (Together) */
+@media (min-width: 992px) and (max-width: 1199px) {
+    .hero-text h1 {
+        font-size: 48px;
+    }
+
+    .services-grid,
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-choose-grid,
+    .how-it-works-grid,
+    .approach-grid {
+        gap: 36px;
+    }
+}
+
+/* 3. PORTRAIT TABLETS (Separate) */
+@media (min-width: 577px) and (max-width: 991px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #111114;
+        flex-direction: column;
+        padding: 20px 24px;
+        gap: 16px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .mobile-menu-btn {
+        display: inline-flex;
+        /* align-items: center; */
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 60px 0 70px;
+    }
+
+    .hero-text h1 {
+        font-size: 44px;
+    }
+
+    .feature-strip-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services-grid,
+    .products-grid,
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-choose-grid,
+    .how-it-works-grid,
+    .approach-grid,
+    .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+
+    .why-choose-image img,
+    .approach-image img {
+        height: 360px;
+    }
+}
+
+/*  4. MOBILE (Separate) */
+@media (max-width: 576px) {
+    .top-bar {
+        font-size: 9px;
+    }
+
+    /* .top-bar-inner {
+        flex-direction: column;
+        gap: 4px;
+        text-align: center;
+    } */
+
+    .nav-links {
+        display: flex;
+        position: fixed;
+        top: 0;
+        right: 0;
+        left: auto;
+        width: 50vw;
+        height: 100vh;
+        background-color: #0e0e11;
+        flex-direction: column;
+        padding: 20px 24px 32px;
+        gap: 6px;
+        border-left: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: -12px 0 32px rgba(0, 0, 0, 0.65);
+        transform: translateX(100%);
+        visibility: hidden;
+        pointer-events: none;
+        transition: transform 0.3s ease, visibility 0.3s ease;
+        z-index: 1001;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 4px;
+        font-size: 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-arrow {
+        display: inline-block;
+        font-size: 12px;
+        color: var(--text-muted);
+        transform: rotate(-45deg);
+    }
+
+    .nav-links a.active {
+        color: var(--primary-color);
+    }
+
+    .nav-links a.active::after {
+        display: none;
+    }
+
+    .sidebar-close-item {
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 8px;
+    }
+
+    .sidebar-close-btn {
+        background: none;
+        border:none;
+        color: var(--secondary-color);
+        width: 34px;
+        height: 34px;
+        border-radius: 4px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .nav-links.active {
+        transform: translateX(0);
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    .nav-actions .btn-sm {
+        display: none;
+    }
+
+    .mobile-menu-btn {
+        display: inline-flex;
+        /* align-items: center; */
+        justify-content: center;
+        border: none;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 50px 0 65px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-highlights {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+
+    .services-grid,
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials-grid {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        gap: 16px;
+        padding-bottom: 8px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+    .testimonials-grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .testimonial-card {
+        flex: 0 0 85%;
+        scroll-snap-align: start;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .feature-strip-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .feature-icon {
+        width: 36px;
+        height: 36px;
+        font: 14px;
+    }
+
+    .feature-info h3 {
+        font-size: 13px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product-img {
+        height: 159px;
+    }
+
+    .product-body {
+        padding: 12px;
+    }
+
+    .product-body h3 {
+        font-size: 14px;
+    }
+
+    .product-body p {
+        font-size: 11.5px;
+        margin-bottom: 12px;
+    }
+.product-price {
+font-size: 18px;
+}
+    .section-header-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-heading h2,
+    .cta-text h2 {
+        font-size: 28px;
+    }
+
+    .why-choose-grid,
+    .how-it-works-grid,
+    .approach-grid,
+    .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .testimonials-footer,
+    .footer-bottom {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .why-choose-image img,
+    .approach-image img {
+        height: 300px;
+    }
+
+    .cta-section {
+        padding: 60px 0;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .service-body h3 {
+        font-size: 20px;
+    }
+
+    .image-badge h4 {
+        font-size: 16px;
+    }
+    .approach-image{
+        min-height: auto;
+    }
+    .approach-content {
+    padding: 28px 36px;
+    }
+    .testimonials-header h2{
+        font-size: 28px;
+    }
+    .testimonials-header{
+        text-align: left;
+    }
+}
