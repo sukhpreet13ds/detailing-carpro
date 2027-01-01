@@ -619,4 +619,8 @@ font-size: 18px;
     .brand-logo img{
         height: 52px;
     }
+    .about-who-editorial p, 
+    .about-editorial-desc {
+font-size: 17px;
+    }
 }

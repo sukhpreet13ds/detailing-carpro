@@ -87,3 +87,30 @@ if (quoteModal) {
         }
     });
 }
+
+// Search Modal
+const searchModal = document.getElementById('searchModal');
+const searchTrigger = document.querySelector('button[aria-label="Search"]');
+const searchInput = document.getElementById('searchModalInput');
+
+if (searchModal && searchTrigger) {
+    searchTrigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        searchModal.classList.add('active');
+        if (searchInput) {
+            setTimeout(() => searchInput.focus(), 100);
+        }
+    });
+
+    searchModal.addEventListener('click', (e) => {
+        if (e.target === searchModal) {
+            searchModal.classList.remove('active');
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && searchModal.classList.contains('active')) {
+            searchModal.classList.remove('active');
+        }
+    });
+}
