@@ -55,3 +55,35 @@ faqItems.forEach((item) => {
         });
     }
 });
+
+// Quote Modal
+const quoteModal = document.getElementById('quoteModal');
+const quoteModalClose = document.getElementById('quoteModalClose');
+const quoteTriggers = document.querySelectorAll('.open-quote-modal, #openQuoteModal');
+
+if (quoteModal) {
+    quoteTriggers.forEach((trigger) => {
+        trigger.addEventListener('click', (e) => {
+            e.preventDefault();
+            quoteModal.classList.add('active');
+        });
+    });
+
+    if (quoteModalClose) {
+        quoteModalClose.addEventListener('click', () => {
+            quoteModal.classList.remove('active');
+        });
+    }
+
+    quoteModal.addEventListener('click', (e) => {
+        if (e.target === quoteModal) {
+            quoteModal.classList.remove('active');
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && quoteModal.classList.contains('active')) {
+            quoteModal.classList.remove('active');
+        }
+    });
+}

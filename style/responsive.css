@@ -496,6 +496,14 @@ font-size: 18px;
         text-align: left;
     }
 
+    .quote-modal-card {
+        padding: 24px 18px;
+    }
+
+    .quote-modal-header h3 {
+        font-size: 20px;
+    }
+
     .about-editorial-card {
         min-height: 320px;
     }
