@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailing Carpo | Premium car care & Protection</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/responsive.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="top-bar">
+            <div class="container top-bar-inner">
+                <p class="top-bar-tagline">Car care, without compromise.</p>
+                <div class="top-bar-contact">
+                    <a href="tel:+919876543210"><i class="fa-solid fa-phone"></i> +91 98765 43210</a>
+                    <a href="mailto:info@carpro.com"><i class="fa-solid fa-envelope"></i> info@carpro.com</a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <div class="container navbar-inner">
+                <a href="#home" class="brand-logo">
+                    <img src="assets/brand.png" alt="Detailing Carpro Logo">
+                </a>
+
+                <ul class="nav-links" id="navLinks">
+                    <li class="sidebar-close-item">
+                        <button type="button" class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close Menu">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </li>
+                    <li><a href="#home" class="active"><span>Home</span><i
+                                class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
+                    <li><a href="#services"><span>Services</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a>
+                    </li>
+                    <li><a href="#shop"><span>Shop</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
+                    <li><a href="#how-it-works"><span>How it works</span><i
+                                class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
+                    <li><a href="#why-choose-us"><span>About</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a>
+                    </li>
+                    <li><a href="#contact"><span>Contact</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a>
+                    </li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button type="button" class="icon-btn" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                    <button type="button" class="icon-btn cart-btn" aria-label="Shopping Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-badge">0</span>
+                    </button>
+                    <a href="#how-it-works" class="btn btn-primary btn-sm">Get a quote</a>
+                    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+                        <span class="burger-line"></span>
+                        <span class="burger-line short"></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="serviceHero">
+            <img src="assets/ctaBG.webp" alt="Detailing Carpro Services" class="serviceHero-bg">
+            <div class="serviceHero-overlay"></div>
+            <div class="container serviceHero-content">
+                <div class="serviceHero-text">
+                    <nav class="serviceHero-breadcrumb" aria-label="Breadcrumb">
+                        <a href="index.html">Home</a>
+                        <span>/</span>
+                        <span class="current">Contact Us</span>
+                    </nav>
+                    <h1>Contact <span class="text-accent">Us</span></h1>
+                    <p>Precision detailing, advanced paint protection and tailored care for every vehicle.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact-form">
+            <div class="container">
+                <div class="contact-top-grid">
+                    <div class="contact-heading-col">
+                        <h2>Feel Free to<br><span class="text-accent">Contact Us</span></h2>
+                        <div class="contact-map-wrap">
+                            <iframe src="https://www.google.com/maps?q=New%20Delhi%2C%20India&output=embed"
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                title="Detailing Carpro Location Map">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" action="#" method="post">
+                        <div class="contact-field">
+                            <input type="text" name="full_name" placeholder="Full Name" required>
+                        </div>
+                        <div class="contact-field">
+                            <input type="email" name="email" placeholder="Email" required>
+                        </div>
+                        <div class="contact-field">
+                            <input type="tel" name="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="contact-field">
+                            <select name="service_type" required>
+                                <option value="" disabled selected>Select Service / Product</option>
+                                <optgroup label="Services">
+                                    <option value="paint-protection-film">Paint Protection Film</option>
+                                    <option value="ceramic-coating">Ceramic Coating</option>
+                                    <option value="interior-detailing">Interior Detailing</option>
+                                    <option value="premium-car-wash">Premium Car Wash</option>
+                                    <option value="exterior-detailing">Exterior Detailing</option>
+                                    <option value="graphene-coating">Graphene Coating</option>
+                                </optgroup>
+                                <optgroup label="Products">
+                                    <option value="quick-detailer-spray">Quick Detailer Spray</option>
+                                    <option value="ph-neutral-car-shampoo">pH-Neutral Car Shampoo</option>
+                                    <option value="ceramic-coating-kit">Ceramic Coating Kit</option>
+                                    <option value="premium-microfiber-towels">Premium Microfiber Towels</option>
+                                    <option value="wheel-rim-cleaner">Wheel &amp; Rim Cleaner</option>
+                                    <option value="complete-detailing-kit">Complete Detailing Kit</option>
+                                </optgroup>
+                                <option value="general-query">General Query</option>
+                            </select>
+                        </div>
+                        <div class="contact-field">
+                            <textarea name="message" rows="3" placeholder="Message (Optional)"></textarea>
+                        </div>
+                        <button type="submit" class="btn-contact-submit">
+                            <span>Send the message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-bottom-bar">
+                    <div class="contact-socials">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                    <div class="contact-details">
+                        <p>No. 08, Automotive Care Avenue, New Delhi</p>
+                        <p>+91 98765 43210 / +91 98765 43211</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="container">
+                <div class="testimonials-header">
+                    <span class="eyebrow">TESTIMONIALS</span>
+                    <h2>What our customers <span class="text-accent">say.</span></h2>
+                    <p>Customer experiences with detailing, protection and vehicle care.</p>
+                    <span class="sample-notice">Sample testimonials for layout preview — replace with genuine customer
+                        reviews.</span>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <i class="fa-solid fa-quote-right quote-icon"></i>
+                        </div>
+                        <p class="testimonial-text">"The paint looked so much deeper and glossier after the detailing. I
+                            appreciated the care taken with the small areas."</p>
+                        <div class="testimonial-author">
+                            <span class="author-badge"><i class="fa-solid fa-car"></i></span>
+                            <div>
+                                <h4>Sample customer review</h4>
+                                <span>Exterior detailing</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <i class="fa-solid fa-quote-right quote-icon"></i>
+                        </div>
+                        <p class="testimonial-text">"I wanted to protect my new car and understand the different
+                            options. The service enquiry made it easy to choose."</p>
+                        <div class="testimonial-author">
+                            <span class="author-badge"><i class="fa-solid fa-shield-halved"></i></span>
+                            <div>
+                                <h4>Sample customer review</h4>
+                                <span>Paint protection film</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <i class="fa-solid fa-quote-right quote-icon"></i>
+                        </div>
+                        <p class="testimonial-text">"The interior felt refreshed, and the advice on maintaining the car
+                            was really helpful. A great experience overall."</p>
+                        <div class="testimonial-author">
+                            <span class="author-badge"><i class="fa-solid fa-spray-can-sparkles"></i></span>
+                            <div>
+                                <h4>Sample customer review</h4>
+                                <span>Interior detailing</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="testimonials-footer">
+                    <span>Have an experience with Detailing Carpro?</span>
+                    <a href="#contact" class="btn btn-outline-dark">Share your feedback</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container faq-grid">
+                <div class="faq-left">
+                    <div class="section-heading">
+                        <span class="eyebrow">NEED TO KNOW</span>
+                        <h2>Car care,<br><span class="text-accent">made simple.</span></h2>
+                        <p>Answers to common questions before you book or shop.</p>
+                        <a href="#contact" class="faq-contact-link">Have another question? Contact us</a>
+                    </div>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item active">
+                        <button type="button" class="faq-question">
+                            <span>What is paint protection film (PPF)?</span>
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>PPF is a transparent protective film applied to painted surfaces. It helps guard your
+                                finish against stone chips, minor scratches, road debris and everyday wear.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>What is the difference between ceramic coating and PPF?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>PPF provides physical impact resistance against rock chips and scratches, while ceramic
+                                coating bonds chemically to add gloss, UV resistance and hydrophobic water-beading.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>How can I get a quote for my car?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Click "Get a quote" or "Request quote" on any service, share your vehicle model and
+                                preferred package, and our team will send a tailored estimate.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>Can I book a service online?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, you can submit your request online and our specialists will confirm a convenient
+                                appointment slot with you.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>How do I order products?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Browse our Car Care Shop section, add your preferred essentials to your bag, and proceed
+                                with your order or enquire directly with our team.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="cta-section" id="contact">
+            <div class="cta-overlay"></div>
+            <div class="container cta-content">
+                <div class="cta-text">
+                    <div class="border-block">
+                        <span class="eyebrow">YOUR CAR DESERVES BETTER</span>
+                        <h2>Ready to<br><span class="text-accent">protect your ride?</span></h2>
+                        <p>Let's find the right detailing solution for your vehicle.</p>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="#how-it-works" class="btn btn-primary">Get a free quote</a>
+                        <a href="tel:+919876543210" class="btn btn-outline"><i class="fa-solid fa-phone"
+                                style="color: var(--primary-color);"></i> Call us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="brand-logo">
+                        <img src="assets/brand.png" alt="Detailing Carpro Logo">
+                    </a>
+                    <p>Professional automotive detailing, protection and car care solutions.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#services">Our services</a></li>
+                        <li><a href="#shop">Care products</a></li>
+                        <li><a href="#how-it-works">How it works</a></li>
+                        <li><a href="#approach">About us</a></li>
+                        <li><a href="#why-choose-us">Why choose us</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Our services</h4>
+                    <ul>
+                        <li><a href="#services">Paint protection film</a></li>
+                        <li><a href="#services">Ceramic coating</a></li>
+                        <li><a href="#services">Interior detailing</a></li>
+                        <li><a href="#services">Exterior detailing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact us</h4>
+                    <ul class="footer-contact">
+                        <li><a href="tel:+919876543210"><i class="fa-solid fa-phone"></i> +91 98765 43210</a></li>
+                        <li><a href="mailto:info@carpro.com"><i class="fa-solid fa-envelope"></i> info@carpro.com</a>
+                        </li>
+                    </ul>
+                    <a href="#how-it-works" class="btn btn-outline-dark footer-cta">Request a service</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Detailing Carpro. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#faq">Privacy</a>
+                    <a href="#home">Back to top</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/script.js"></script>
+</body>
+
+</html>
