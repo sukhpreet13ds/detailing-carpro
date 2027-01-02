@@ -271,7 +271,7 @@ document.querySelectorAll('.product-card').forEach((card) => {
                 id: card.dataset.id || 'shop1',
                 name: card.dataset.name || card.querySelector('h3')?.textContent || 'Product',
                 price: Number(card.dataset.price || 599),
-                img: card.dataset.img || card.querySelector('img')?.src || 'assets/shop1.webp',
+                img: card.dataset.img || card.querySelector('img')?.src || 'assets/shop1.png',
                 meta: card.dataset.meta || 'Car Care'
             };
             addToCart(prod, 1);
@@ -359,7 +359,7 @@ if (pdAddToCart) {
             id: 'shop1',
             name: 'Quick Detailer Spray',
             price: 599,
-            img: pdMainImg ? pdMainImg.src : 'assets/shop1.webp',
+            img: pdMainImg ? pdMainImg.src : 'assets/shop1.png',
             meta: '500 ml'
         }, pdQty);
     });
@@ -371,7 +371,7 @@ if (pdBuyNow) {
             id: 'shop1',
             name: 'Quick Detailer Spray',
             price: 599,
-            img: pdMainImg ? pdMainImg.src : 'assets/shop1.webp',
+            img: pdMainImg ? pdMainImg.src : 'assets/shop1.png',
             meta: '500 ml'
         }, pdQty);
     });
