@@ -2521,6 +2521,64 @@ img {
     color: #52525b;
 }
 
+/* Docs / Legal Pages (Privacy & Terms) */
+.terms-section {
+    padding: 70px 0 80px;
+    background-color: #ffffff;
+    color: #111114;
+}
+
+.terms-doc {
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.terms-doc .terms-updated {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary-color);
+    background-color: rgba(237, 41, 60, 0.08);
+    padding: 6px 12px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.terms-doc h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111114;
+    margin: 30px 0 10px;
+    padding-top: 20px;
+    border-top: 1px solid #e4e4e7;
+}
+
+.terms-doc h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #111114;
+    margin: 16px 0 8px;
+}
+
+.terms-doc p {
+    font-size: 14.5px;
+    color: #3f3f46;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.terms-doc ul {
+    margin: 8px 0 16px 20px;
+    list-style: disc;
+}
+
+.terms-doc ul li {
+    font-size: 14px;
+    color: #3f3f46;
+    line-height: 1.65;
+    margin-bottom: 6px;
+}
+
 .pd-suggested-section {
     margin-top: 64px;
     padding-top: 48px;
