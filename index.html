@@ -41,7 +41,7 @@
                                 class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
                     <li><a href="services.html"><span>Services</span><i
                                 class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
-                    <li><a href="index.html#shop"><span>Shop</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a>
+                    <li><a href="products.html"><span>Shop</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a>
                     </li>
                     <li><a href="how-it-works.html"><span>How it works</span><i
                                 class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
@@ -399,7 +399,7 @@
                 </div>
 
                 <div class="products-grid">
-                    <article class="product-card">
+                    <article class="product-card" data-id="shop1" data-name="Quick Detailer Spray" data-price="599" data-img="assets/shop1.png" data-meta="EXTERIOR | 500 ML">
                         <div class="product-img">
                             <img src="assets/shop1.png" alt="Quick Detailer Spray">
                         </div>
@@ -408,11 +408,14 @@
                             <h3>Quick Detailer Spray</h3>
                             <p>A spray for quick exterior maintenance.</p>
                             <div class="product-price">₹599</div>
-                            <button type="button" class="btn-add-bag">Add to bag</button>
+                            <div class="product-card-actions">
+                                <button type="button" class="btn-add-bag">Add to bag</button>
+                                <a href="product-detail.html" class="btn-view-detail">View detail</a>
+                            </div>
                         </div>
                     </article>
 
-                    <article class="product-card">
+                    <article class="product-card" data-id="shop2" data-name="pH-Neutral Car Shampoo" data-price="799" data-img="assets/shop2.png" data-meta="EXTERIOR | 500 ML">
                         <div class="product-img">
                             <img src="assets/shop2.png" alt="pH-Neutral Car Shampoo">
                         </div>
@@ -421,11 +424,14 @@
                             <h3>pH-Neutral Car Shampoo</h3>
                             <p>For a gentle, regular car wash.</p>
                             <div class="product-price">₹799</div>
-                            <button type="button" class="btn-add-bag">Add to bag</button>
+                            <div class="product-card-actions">
+                                <button type="button" class="btn-add-bag">Add to bag</button>
+                                <a href="product-detail.html" class="btn-view-detail">View detail</a>
+                            </div>
                         </div>
                     </article>
 
-                    <article class="product-card">
+                    <article class="product-card" data-id="shop3" data-name="Ceramic Coating Kit" data-price="2499" data-img="assets/shop3.png" data-meta="PROTECTION | 30 ML KIT">
                         <div class="product-img">
                             <img src="assets/shop3.png" alt="Ceramic Coating Kit">
                         </div>
@@ -434,11 +440,14 @@
                             <h3>Ceramic Coating Kit</h3>
                             <p>A coating kit for paint protection care.</p>
                             <div class="product-price">₹2,499</div>
-                            <button type="button" class="btn-add-bag">Add to bag</button>
+                            <div class="product-card-actions">
+                                <button type="button" class="btn-add-bag">Add to bag</button>
+                                <a href="product-detail.html" class="btn-view-detail">View detail</a>
+                            </div>
                         </div>
                     </article>
 
-                    <article class="product-card">
+                    <article class="product-card" data-id="shop4" data-name="Premium Microfiber Towels" data-price="499" data-img="assets/shop4.png" data-meta="ACCESSORIES | PACK OF 3">
                         <div class="product-img">
                             <img src="assets/shop4.png" alt="Premium Microfiber Towels">
                         </div>
@@ -447,11 +456,14 @@
                             <h3>Premium Microfiber Towels</h3>
                             <p>Soft towels for detailing and drying.</p>
                             <div class="product-price">₹499</div>
-                            <button type="button" class="btn-add-bag">Add to bag</button>
+                            <div class="product-card-actions">
+                                <button type="button" class="btn-add-bag">Add to bag</button>
+                                <a href="product-detail.html" class="btn-view-detail">View detail</a>
+                            </div>
                         </div>
                     </article>
 
-                    <article class="product-card">
+                    <article class="product-card" data-id="shop5" data-name="Wheel &amp; Rim Cleaner" data-price="649" data-img="assets/shop5.png" data-meta="EXTERIOR | 500 ML">
                         <div class="product-img">
                             <img src="assets/shop5.png" alt="Wheel &amp; Rim Cleaner">
                         </div>
@@ -460,11 +472,14 @@
                             <h3>Wheel &amp; Rim Cleaner</h3>
                             <p>For removing everyday dirt from wheels.</p>
                             <div class="product-price">₹649</div>
-                            <button type="button" class="btn-add-bag">Add to bag</button>
+                            <div class="product-card-actions">
+                                <button type="button" class="btn-add-bag">Add to bag</button>
+                                <a href="product-detail.html" class="btn-view-detail">View detail</a>
+                            </div>
                         </div>
                     </article>
 
-                    <article class="product-card">
+                    <article class="product-card" data-id="shop6" data-name="Complete Detailing Kit" data-price="1999" data-img="assets/shop6.png" data-meta="KITS | MULTI-PIECE KIT">
                         <div class="product-img">
                             <img src="assets/shop6.png" alt="Complete Detailing Kit">
                         </div>
@@ -473,7 +488,10 @@
                             <h3>Complete Detailing Kit</h3>
                             <p>A collection of everyday car care essentials.</p>
                             <div class="product-price">₹1,999</div>
-                            <button type="button" class="btn-add-bag">Add to bag</button>
+                            <div class="product-card-actions">
+                                <button type="button" class="btn-add-bag">Add to bag</button>
+                                <a href="product-detail.html" class="btn-view-detail">View detail</a>
+                            </div>
                         </div>
                     </article>
                 </div>
@@ -800,7 +818,31 @@
             <input type="text" id="searchModalInput" placeholder="Search services, products...">
         </div>
     </div>
-    <script src="script/script.js"></script>
+        <!-- Cart Sidebar -->
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+        <div class="cart-header">
+            <h3 id="cartTitle">YOUR CART (0)</h3>
+            <button type="button" class="cart-close-btn" id="cartCloseBtn" aria-label="Close Cart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="cart-body">
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-more">
+                <h4 class="cart-more-title">MORE PRODUCTS</h4>
+                <div class="cart-more-grid" id="cartMoreGrid"></div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-subtotal-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">?0.00</span>
+            </div>
+            <button type="button" class="cart-checkout-btn" id="cartCheckoutBtn">Proceed to Checkout</button>
+        </div>
+    </aside>
+<script src="script/script.js"></script>
 </body>
 
 </html>

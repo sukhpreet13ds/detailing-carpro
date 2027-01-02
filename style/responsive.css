@@ -49,6 +49,7 @@
         visibility: hidden;
         pointer-events: none;
         transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.28s ease, visibility 0.28s ease;
+        overflow-y: auto;
         z-index: 1001;
     }
 
@@ -97,7 +98,7 @@
         align-items: center;
         justify-content: space-between;
         padding: 12px 4px;
-        font-size: 38px;
+        font-size: 34px;
         border-bottom: 1px solid rgba(255, 255, 255, 0.06);
     }
 
@@ -192,7 +193,8 @@
     .approach-grid,
     .faq-grid,
     .about-editorial-top,
-    .contact-top-grid {
+    .contact-top-grid,
+    .pd-grid {
         grid-template-columns: 1fr;
         gap: 32px;
     }
@@ -284,6 +286,17 @@
     .process-header {
         text-align: left;
     }
+
+    .cart-item-info h4 {
+        font-size: 13px;
+    }
+
+    .pd-main-img {
+        height: 512px;
+    }
+    .pd-title {
+    font-size: 26px;
+    }
 }
 
 /*  4. MOBILE (Separate) */
@@ -320,6 +333,7 @@
         visibility: hidden;
         pointer-events: none;
         transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.28s ease, visibility 0.28s ease;
+        overflow-y: auto;
         z-index: 1001;
     }
 
@@ -564,6 +578,29 @@
         font-size: 20px;
     }
 
+    .cart-drawer {
+        width: 100vw;
+        max-width: 100vw;
+        min-width: 0;
+    }
+
+    .pd-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .pd-main-img {
+        height: 320px;
+    }
+
+    .pd-trust-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pd-specs-table th {
+        width: 130px;
+    }
+
     .about-editorial-card {
         min-height: 320px;
     }
@@ -692,6 +729,7 @@
 
     .process-step {
         align-items: flex-start;
+        padding: 10px;
     }
 
     .process-step p {
@@ -700,5 +738,25 @@
 
     .process-header {
         text-align: left;
+    }
+
+    .product-card-actions {
+        grid-template-columns: 1fr
+    }
+
+    .pd-trust-card strong {
+        font-size: 14px;
+    }
+
+    .pd-title {
+        font-size: 28px;
+    }
+
+    .pd-specs-section h2 {
+        font-size: 24px;
+    }
+
+    .hero-description {
+        font-size: 16px;
     }
 }

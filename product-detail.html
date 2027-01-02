@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailing Carpo | Premium car care & Protection</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/responsive.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="top-bar">
+            <div class="container top-bar-inner">
+                <p class="top-bar-tagline">Car care, without compromise.</p>
+                <div class="top-bar-contact">
+                    <a href="tel:+919876543210"><i class="fa-solid fa-phone"></i> +91 98765 43210</a>
+                    <a href="mailto:info@carpro.com"><i class="fa-solid fa-envelope"></i> info@carpro.com</a>
+                </div>
+            </div>
+        </div>
+
+        <nav class="navbar">
+            <div class="container navbar-inner">
+                <a href="index.html" class="brand-logo">
+                    <img src="assets/brand.png" alt="Detailing Carpro Logo">
+                </a>
+
+                <ul class="nav-links" id="navLinks">
+                    <li class="sidebar-close-item">
+                        <button type="button" class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Close Menu">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </li>
+
+                    <li><a href="index.html"><span>Home</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
+                    <li><a href="services.html"><span>Services</span><i
+                                class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
+                    <li><a href="products.html"><span>Shop</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a>
+                    </li>
+                    <li><a href="how-it-works.html"><span>How it works</span><i
+                                class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
+                    <li><a href="about.html"><span>About</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a>
+                    </li>
+                    <li><a href="contact.html"><span>Contact</span><i
+                                class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <button type="button" class="icon-btn" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                    <button type="button" class="icon-btn cart-btn" aria-label="Shopping Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-badge">0</span>
+                    </button>
+                    <a href="#" class="btn btn-primary btn-sm open-quote-modal">Get a quote</a>
+                    <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+                        <span class="burger-line"></span>
+                        <span class="burger-line short"></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="productDetail">
+            <div class="container">
+                <div class="pd-grid">
+                    <div class="pd-gallery">
+                        <div class="pd-main-img" id="pdMainImgWrap">
+                            <img src="assets/shop1.png" alt="Quick Detailer Spray" id="pdMainImg">
+                        </div>
+                        <div class="pd-thumbs-wrap">
+                            <button type="button" class="pd-thumb-arrow" id="pdThumbPrev"
+                                aria-label="Previous thumbnails">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button>
+                            <div class="pd-thumbs" id="pdThumbs">
+                                <button type="button" class="pd-thumb active" data-img="assets/shop1.png">
+                                    <img src="assets/shop1.png" alt="Quick Detailer Spray View 1">
+                                </button>
+                                <button type="button" class="pd-thumb" data-img="assets/shop2.png">
+                                    <img src="assets/shop2.png" alt="Quick Detailer Spray View 2">
+                                </button>
+                                <button type="button" class="pd-thumb" data-img="assets/shop3.png">
+                                    <img src="assets/shop3.png" alt="Quick Detailer Spray View 3">
+                                </button>
+                                <button type="button" class="pd-thumb" data-img="assets/shop4.png">
+                                    <img src="assets/shop4.png" alt="Quick Detailer Spray View 4">
+                                </button>
+                                <button type="button" class="pd-thumb" data-img="assets/shop5.png">
+                                    <img src="assets/shop5.png" alt="Quick Detailer Spray View 5">
+                                </button>
+                            </div>
+                            <button type="button" class="pd-thumb-arrow" id="pdThumbNext" aria-label="Next thumbnails">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="pd-info">
+                        <h1 class="pd-title">Quick Detailer Spray</h1>
+                        <div class="pd-meta-row">
+                            <div><span>Size:</span> <strong>500 ml</strong></div>
+                            <div><span>Category:</span> <strong>Exterior Care</strong></div>
+                        </div>
+                        <div class="pd-price">₹599</div>
+
+                        <div class="pd-actions-row">
+                            <div class="pd-qty">
+                                <button type="button" id="pdQtyMinus" aria-label="Decrease quantity">-</button>
+                                <span id="pdQtyVal">1</span>
+                                <button type="button" id="pdQtyPlus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <button type="button" class="pd-add-btn" id="pdAddToCart">Add to cart</button>
+                        </div>
+                        <button type="button" class="pd-buy-btn" id="pdBuyNow">Buy it Now</button>
+
+                        <div class="pd-perks">
+                            <p><i class="fa-solid fa-truck-fast"></i> Free delivery on all orders above ₹999</p>
+                            <p><i class="fa-solid fa-rotate-left"></i> 7 Days Replacement T&amp;C</p>
+                        </div>
+
+                        <div class="pd-offer-box">
+                            <h4>Detailing Care Guide <span class="text-accent">· Complimentary</span></h4>
+                            <p>Includes our step-by-step surface maintenance guide for ceramic-coated, PPF-wrapped, and
+                                bare painted vehicles.</p>
+                        </div>
+
+                        <div class="pd-trust-grid">
+                            <div class="pd-trust-card">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <div>
+                                    <span>TRUST BADGE</span>
+                                    <strong>Secure Payment</strong>
+                                </div>
+                            </div>
+                            <div class="pd-trust-card">
+                                <i class="fa-solid fa-bolt"></i>
+                                <div>
+                                    <span>TRUST BADGE</span>
+                                    <strong>Fast Dispatch</strong>
+                                </div>
+                            </div>
+                            <div class="pd-trust-card">
+                                <i class="fa-solid fa-award"></i>
+                                <div>
+                                    <span>TRUST BADGE</span>
+                                    <strong>Studio Grade</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pd-specs-section">
+                    <h2>PRODUCT INFORMATION</h2>
+                    <p>
+                        Keep your vehicle's finish looking freshly detailed between washes with Detailing Carpro Quick
+                        Detailer Spray. Formulated for safe, streak-free wipe-downs, it lifts light dust, fingerprints
+                        and water spots while boosting hydrophobic gloss on painted panels, PPF and ceramic coatings.
+                    </p>
+                    <table class="pd-specs-table">
+                        <tbody>
+                            <tr>
+                                <th>Product</th>
+                                <td>Quick Detailer Spray</td>
+                            </tr>
+                            <tr>
+                                <th>Category</th>
+                                <td>Exterior Maintenance</td>
+                            </tr>
+                            <tr>
+                                <th>Volume</th>
+                                <td>500 ml</td>
+                            </tr>
+                            <tr>
+                                <th>Surface Compatibility</th>
+                                <td>Clear Coat, PPF, Ceramic &amp; Graphene Coatings</td>
+                            </tr>
+                            <tr>
+                                <th>Finish</th>
+                                <td>High-Gloss, Streak-Free</td>
+                            </tr>
+                            <tr>
+                                <th>Application</th>
+                                <td>Spray &amp; Wipe with Microfiber Towel</td>
+                            </tr>
+                            <tr>
+                                <th>Shelf Life</th>
+                                <td>24 Months</td>
+                            </tr>
+                            <tr>
+                                <th>Support</th>
+                                <td>Detailing Carpro Studio Assistance</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pd-suggested-section">
+                    <h2>YOU MAY ALSO LIKE</h2>
+                    <div class="products-grid">
+                        <article class="product-card" data-id="shop2" data-name="pH-Neutral Car Shampoo"
+                            data-price="799" data-img="assets/shop2.png" data-meta="EXTERIOR | 500 ML">
+                            <div class="product-img"><img src="assets/shop2.png" alt="pH-Neutral Car Shampoo"></div>
+                            <div class="product-body">
+                                <span class="product-meta">EXTERIOR | 500 ML</span>
+                                <h3>pH-Neutral Car Shampoo</h3>
+                                <p>For a gentle, regular car wash.</p>
+                                <div class="product-price">₹799</div>
+                                <div class="product-card-actions">
+                                    <button type="button" class="btn-add-bag">Add to bag</button>
+                                    <a href="product-detail.html" class="btn-view-detail">View detail</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="shop3" data-name="Ceramic Coating Kit" data-price="2499"
+                            data-img="assets/shop3.png" data-meta="PROTECTION | 30 ML KIT">
+                            <div class="product-img"><img src="assets/shop3.png" alt="Ceramic Coating Kit"></div>
+                            <div class="product-body">
+                                <span class="product-meta">PROTECTION | 30 ML KIT</span>
+                                <h3>Ceramic Coating Kit</h3>
+                                <p>A coating kit for paint protection care.</p>
+                                <div class="product-price">₹2,499</div>
+                                <div class="product-card-actions">
+                                    <button type="button" class="btn-add-bag">Add to bag</button>
+                                    <a href="product-detail.html" class="btn-view-detail">View detail</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="product-card" data-id="shop4" data-name="Premium Microfiber Towels"
+                            data-price="499" data-img="assets/shop4.png" data-meta="ACCESSORIES | PACK OF 3">
+                            <div class="product-img"><img src="assets/shop4.png" alt="Premium Microfiber Towels"></div>
+                            <div class="product-body">
+                                <span class="product-meta">ACCESSORIES | PACK OF 3</span>
+                                <h3>Premium Microfiber Towels</h3>
+                                <p>Soft towels for detailing and drying.</p>
+                                <div class="product-price">₹499</div>
+                                <div class="product-card-actions">
+                                    <button type="button" class="btn-add-bag">Add to bag</button>
+                                    <a href="product-detail.html" class="btn-view-detail">View detail</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Testimonials Section -->
+        <section class="testimonials-section" id="testimonials">
+            <div class="container">
+                <div class="testimonials-header">
+                    <span class="eyebrow">TESTIMONIALS</span>
+                    <h2>What our customers <span class="text-accent">say.</span></h2>
+                    <p>Customer experiences with detailing, protection and vehicle care.</p>
+                    <span class="sample-notice">Sample testimonials for layout preview — replace with genuine customer
+                        reviews.</span>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <i class="fa-solid fa-quote-right quote-icon"></i>
+                        </div>
+                        <p class="testimonial-text">"The paint looked so much deeper and glossier after the detailing. I
+                            appreciated the care taken with the small areas."</p>
+                        <div class="testimonial-author">
+                            <span class="author-badge"><i class="fa-solid fa-car"></i></span>
+                            <div>
+                                <h4>Sample customer review</h4>
+                                <span>Exterior detailing</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <i class="fa-solid fa-quote-right quote-icon"></i>
+                        </div>
+                        <p class="testimonial-text">"I wanted to protect my new car and understand the different
+                            options. The service enquiry made it easy to choose."</p>
+                        <div class="testimonial-author">
+                            <span class="author-badge"><i class="fa-solid fa-shield-halved"></i></span>
+                            <div>
+                                <h4>Sample customer review</h4>
+                                <span>Paint protection film</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="stars">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <i class="fa-solid fa-quote-right quote-icon"></i>
+                        </div>
+                        <p class="testimonial-text">"The interior felt refreshed, and the advice on maintaining the car
+                            was really helpful. A great experience overall."</p>
+                        <div class="testimonial-author">
+                            <span class="author-badge"><i class="fa-solid fa-spray-can-sparkles"></i></span>
+                            <div>
+                                <h4>Sample customer review</h4>
+                                <span>Interior detailing</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="testimonials-footer">
+                    <span>Have an experience with Detailing Carpro?</span>
+                    <a href="#contact" class="btn btn-outline-dark">Share your feedback</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="container faq-grid">
+                <div class="faq-left">
+                    <div class="section-heading">
+                        <span class="eyebrow">NEED TO KNOW</span>
+                        <h2>Car care,<br><span class="text-accent">made simple.</span></h2>
+                        <p>Answers to common questions before you book or shop.</p>
+                        <a href="contact.html" class="faq-contact-link">Have another question? Contact us</a>
+                    </div>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item active">
+                        <button type="button" class="faq-question">
+                            <span>What is paint protection film (PPF)?</span>
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>PPF is a transparent protective film applied to painted surfaces. It helps guard your
+                                finish against stone chips, minor scratches, road debris and everyday wear.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>What is the difference between ceramic coating and PPF?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>PPF provides physical impact resistance against rock chips and scratches, while ceramic
+                                coating bonds chemically to add gloss, UV resistance and hydrophobic water-beading.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>How can I get a quote for my car?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Click "Get a quote" or "Request quote" on any service, share your vehicle model and
+                                preferred package, and our team will send a tailored estimate.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>Can I book a service online?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Yes, you can submit your request online and our specialists will confirm a convenient
+                                appointment slot with you.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question">
+                            <span>How do I order products?</span>
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Browse our Car Care Shop section, add your preferred essentials to your bag, and proceed
+                                with your order or enquire directly with our team.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="cta-section" id="contact">
+            <div class="cta-overlay"></div>
+            <div class="container cta-content">
+                <div class="cta-text">
+                    <div class="border-block">
+                        <span class="eyebrow">YOUR CAR DESERVES BETTER</span>
+                        <h2>Ready to<br><span class="text-accent">protect your ride?</span></h2>
+                        <p>Let's find the right detailing solution for your vehicle.</p>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="#" class="btn btn-primary open-quote-modal">Get a free quote</a>
+                        <a href="tel:+919876543210" class="btn btn-outline"><i class="fa-solid fa-phone"
+                                style="color: var(--primary-color);"></i> Call us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="brand-logo">
+                        <img src="assets/brand.png" alt="Detailing Carpro Logo">
+                    </a>
+                    <p>Professional automotive detailing, protection and car care solutions.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#services">Our services</a></li>
+                        <li><a href="#shop">Care products</a></li>
+                        <li><a href="#how-it-works">How it works</a></li>
+                        <li><a href="#approach">About us</a></li>
+                        <li><a href="#why-choose-us">Why choose us</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Our services</h4>
+                    <ul>
+                        <li><a href="#services">Paint protection film</a></li>
+                        <li><a href="#services">Ceramic coating</a></li>
+                        <li><a href="#services">Interior detailing</a></li>
+                        <li><a href="#services">Exterior detailing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact us</h4>
+                    <ul class="footer-contact">
+                        <li><a href="tel:+919876543210"><i class="fa-solid fa-phone"></i> +91 98765 43210</a></li>
+                        <li><a href="mailto:info@carpro.com"><i class="fa-solid fa-envelope"></i> info@carpro.com</a>
+                        </li>
+                    </ul>
+                    <a href="#how-it-works" class="btn btn-outline-dark footer-cta">Request a service</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Detailing Carpro. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#faq">Privacy</a>
+                    <a href="#home">Back to top</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quote Modal -->
+    <div class="quote-modal" id="quoteModal" aria-hidden="true">
+        <div class="quote-modal-card" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+            <button type="button" class="quote-modal-close" id="quoteModalClose" aria-label="Close Modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="quote-modal-header">
+                <h3 id="quoteModalTitle">Get a <span class="text-accent">Free Quote</span></h3>
+                <p>Fill in your details and our team will get back to you shortly.</p>
+            </div>
+            <form class="contact-form" action="#" method="post">
+                <div class="contact-field">
+                    <input type="text" name="full_name" placeholder="Full Name" required>
+                </div>
+                <div class="contact-field">
+                    <input type="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="contact-field">
+                    <input type="tel" name="phone" placeholder="Phone Number" required>
+                </div>
+                <div class="contact-field">
+                    <select name="service_type" required>
+                        <option value="" disabled selected>Select Service / Product</option>
+                        <optgroup label="Services">
+                            <option value="paint-protection-film">Paint Protection Film</option>
+                            <option value="ceramic-coating">Ceramic Coating</option>
+                            <option value="interior-detailing">Interior Detailing</option>
+                            <option value="premium-car-wash">Premium Car Wash</option>
+                            <option value="exterior-detailing">Exterior Detailing</option>
+                            <option value="graphene-coating">Graphene Coating</option>
+                        </optgroup>
+                        <optgroup label="Products">
+                            <option value="quick-detailer-spray">Quick Detailer Spray</option>
+                            <option value="ph-neutral-car-shampoo">pH-Neutral Car Shampoo</option>
+                            <option value="ceramic-coating-kit">Ceramic Coating Kit</option>
+                            <option value="premium-microfiber-towels">Premium Microfiber Towels</option>
+                            <option value="wheel-rim-cleaner">Wheel &amp; Rim Cleaner</option>
+                            <option value="complete-detailing-kit">Complete Detailing Kit</option>
+                        </optgroup>
+                        <option value="general-query">General Query</option>
+                    </select>
+                </div>
+                <div class="contact-field">
+                    <textarea name="message" rows="3" placeholder="Message (Optional)"></textarea>
+                </div>
+                <button type="submit" class="btn-contact-submit">
+                    <span>Send the message</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal" aria-hidden="true">
+        <div class="search-modal-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchModalInput" placeholder="Search services, products...">
+        </div>
+    </div>
+    <!-- Cart Sidebar -->
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+        <div class="cart-header">
+            <h3 id="cartTitle">YOUR CART (0)</h3>
+            <button type="button" class="cart-close-btn" id="cartCloseBtn" aria-label="Close Cart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="cart-body">
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-more">
+                <h4 class="cart-more-title">MORE PRODUCTS</h4>
+                <div class="cart-more-grid" id="cartMoreGrid"></div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-subtotal-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">?0.00</span>
+            </div>
+            <button type="button" class="cart-checkout-btn" id="cartCheckoutBtn">Proceed to Checkout</button>
+        </div>
+    </aside>
+    <script src="script/script.js"></script>
+</body>
+
+</html>

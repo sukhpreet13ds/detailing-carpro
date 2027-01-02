@@ -40,7 +40,7 @@
                     <li><a href="index.html"><span>Home</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
                     <li><a href="services.html"><span>Services</span><i
                                 class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
-                    <li><a href="index.html#shop"><span>Shop</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a>
+                    <li><a href="products.html"><span>Shop</span><i class="fa-solid fa-arrow-right nav-arrow"></i></a>
                     </li>
                     <li><a href="how-it-works.html" class="active"><span>How it works</span><i
                                 class="fa-solid fa-arrow-right nav-arrow"></i></a></li>
@@ -84,7 +84,7 @@
                         <span class="current">How it works</span>
                     </nav>
                     <h1>How <span class="text-accent">It Works</span></h1>
-                    <p>Precision detailing, advanced paint protection and tailored care for every vehicle.</p>
+                    <p>A simple three-step process from choosing your service to booking your studio appointment.</p>
                 </div>
             </div>
         </section>
@@ -500,6 +500,30 @@
             <input type="text" id="searchModalInput" placeholder="Search services, products...">
         </div>
     </div>
+    <!-- Cart Sidebar -->
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+        <div class="cart-header">
+            <h3 id="cartTitle">YOUR CART (0)</h3>
+            <button type="button" class="cart-close-btn" id="cartCloseBtn" aria-label="Close Cart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="cart-body">
+            <div class="cart-items" id="cartItems"></div>
+            <div class="cart-more">
+                <h4 class="cart-more-title">MORE PRODUCTS</h4>
+                <div class="cart-more-grid" id="cartMoreGrid"></div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-subtotal-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">?0.00</span>
+            </div>
+            <button type="button" class="cart-checkout-btn" id="cartCheckoutBtn">Proceed to Checkout</button>
+        </div>
+    </aside>
     <script src="script/script.js"></script>
 </body>
 
