@@ -371,7 +371,7 @@ if (pdBuyNow) {
             id: 'shop1',
             name: 'Quick Detailer Spray',
             price: 599,
-            img: pdMainImg ? pdMainImg.src : 'assets/shop1.png',
+            img: pdMainImg ? pdMainImg.src : 'assets/shop1.webp',
             meta: '500 ml'
         }, pdQty);
     });
