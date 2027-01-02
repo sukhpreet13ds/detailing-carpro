@@ -139,7 +139,7 @@ if (searchModal && searchTrigger) {
 
 // Workable Dummy Cart Sidebar
 const SUGGESTED_PRODUCTS = [
-    { id: 'shop1', name: 'Quick Detailer Spray', price: 599, img: 'assets/shop1.png', meta: '500 ml' },
+    { id: 'shop1', name: 'Quick Detailer Spray', price: 599, img: 'assets/shop1.webp', meta: '500 ml' },
     { id: 'shop2', name: 'pH-Neutral Car Shampoo', price: 799, img: 'assets/shop2.png', meta: '500 ml' },
     { id: 'shop3', name: 'Ceramic Coating Kit', price: 2499, img: 'assets/shop3.png', meta: '30 ml Kit' },
     { id: 'shop4', name: 'Premium Microfiber Towels', price: 499, img: 'assets/shop4.png', meta: 'Pack of 3' },
@@ -271,7 +271,7 @@ document.querySelectorAll('.product-card').forEach((card) => {
                 id: card.dataset.id || 'shop1',
                 name: card.dataset.name || card.querySelector('h3')?.textContent || 'Product',
                 price: Number(card.dataset.price || 599),
-                img: card.dataset.img || card.querySelector('img')?.src || 'assets/shop1.png',
+                img: card.dataset.img || card.querySelector('img')?.src || 'assets/shop1.webp',
                 meta: card.dataset.meta || 'Car Care'
             };
             addToCart(prod, 1);
@@ -359,7 +359,7 @@ if (pdAddToCart) {
             id: 'shop1',
             name: 'Quick Detailer Spray',
             price: 599,
-            img: pdMainImg ? pdMainImg.src : 'assets/shop1.png',
+            img: pdMainImg ? pdMainImg.src : 'assets/shop1.webp',
             meta: '500 ml'
         }, pdQty);
     });
@@ -371,7 +371,7 @@ if (pdBuyNow) {
             id: 'shop1',
             name: 'Quick Detailer Spray',
             price: 599,
-            img: pdMainImg ? pdMainImg.src : 'assets/shop1.png',
+            img: pdMainImg ? pdMainImg.src : 'assets/shop1.webp',
             meta: '500 ml'
         }, pdQty);
     });
